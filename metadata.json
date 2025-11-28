@@ -1,0 +1,5 @@
+{
+  "name": "MagicTravel - AI Photo Cleaner",
+  "description": "A smart travel photo editor that removes pedestrians and enhances images using Google Gemini 3 Pro (Nano-Banana Pro).",
+  "requestFramePermissions": []
+}
